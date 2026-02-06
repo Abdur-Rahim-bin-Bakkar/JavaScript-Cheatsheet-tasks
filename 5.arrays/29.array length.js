@@ -1,0 +1,1 @@
+let friends = ['rahim', 'abir', 'al-amin', 'sadik', 'basar', 'sajid', ' sumon', 'hadi']
